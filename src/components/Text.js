@@ -35,7 +35,6 @@ export default function Text(props) {
     }
   }
   const handleOn = (event)=>{
-    // console.log("onChange");
     setState(event.target.value)
   }
   
@@ -60,6 +59,10 @@ export default function Text(props) {
         <h3>Your Text Info</h3>
        <p>
         {state.split(/\s+/).filter((element) => element.length !== 0).length} - Word and {state.length} - Character
+        <br/>
+        
+         Read minut per Word - {0.008 * state.split(/\s+/).filter((word) => word.length !==0).length}
+       
       </p>
         <h3>Preview</h3>
         <p>{state.length>0?state:"Enter your text in text box to Previewing here."}</p>
